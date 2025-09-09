@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIJUTECH - Joias de Luxo</title>
+    <meta name="description" content="Descubra joias de luxo com a BIJUTECH. Coleções elegantes para o sofisticado moderno.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Cabeçalho da página -->
+    <header id="cabecalho">
+        <nav class="navegacao">
+            <h1 id="marca">BIJUTECH</h1>
+
+            <ul class="menu-principal">
+                <li><a href="#" class="link-navegacao">Mulher</a></li>
+                <li><a href="#" class="link-navegacao">Homem</a></li>
+                <li><a href="#" class="link-navegacao">Acessórios</a></li>
+                <li><a href="#" class="link-navegacao">Coleções</a></li>
+            </ul>
+
+            <section class="icones-navegacao">
+                <button class="botao-icone" aria-label="Buscar">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="botao-icone" aria-label="Conta">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <button class="botao-icone" aria-label="Carrinho">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                </button>
+                <button class="botao-menu-mobile" id="botao-menu-mobile" aria-label="Menu">
+                    <span class="linha-hamburguer"></span>
+                    <span class="linha-hamburguer"></span>
+                    <span class="linha-hamburguer"></span>
+                </button>
+            </section>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- Seção principal de destaque -->
+        <section class="secao-principal">
+            <!-- Imagem principal -->
+            <figure class="imagem-principal">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                     alt="Modelo masculino elegante" 
+                     class="imagem-modelo">
+            </figure>
+
+            <!-- Conteúdo de destaque -->
+            <article class="conteudo-principal">
+                <h2 class="titulo-principal">BIJUTECH</h2>
+                
+                <section class="subtitulo-principal">
+                    <p class="texto-temporada">Fall Winter 2025</p>
+                    <hr class="divisor">
+                </section>
+
+                <button class="botao-principal" id="botao-principal">
+                    <span class="texto-botao">COMPRAR NOVA COLEÇÃO</span>
+                </button>
+            </article>
+
+            <!-- Indicador de rolagem -->
+            <aside class="indicador-rolagem">
+                <span class="linha-rolagem"></span>
+            </aside>
+        </section>
+
+        <!-- Seção de produtos em destaque -->
+        <section class="secao-produtos">
+            <article class="container">
+                <header class="cabecalho-secao">
+                    <h2 class="titulo-secao">Coleção em Destaque</h2>
+                    <p class="descricao-secao">
+                        Descubra nossa seleção cuidadosamente curada de peças de luxo que definem a elegância moderna.
+                    </p>
+                </header>
+
+                <section class="grade-produtos">
+                    <article class="produto">
+                        <figure class="imagem-produto">
+                            <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Pulseiras elegantes">
+                        </figure>
+                        <header class="conteudo-produto">
+                            <h3 class="titulo-produto">Pulseiras</h3>
+                            <p class="subtitulo-produto">Sofisticação elegante</p>
+                        </header>
+                    </article>
+
+                    <article class="produto">
+                        <figure class="imagem-produto">
+                            <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Relógios de luxo">
+                        </figure>
+                        <header class="conteudo-produto">
+                            <h3 class="titulo-produto">Relógios</h3>
+                            <p class="subtitulo-produto">Estilo sem esforço</p>
+                        </header>
+                    </article>
+
+                    <article class="produto">
+                        <figure class="imagem-produto">
+                            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+                                 alt="Colares elegantes">
+                        </figure>
+                        <header class="conteudo-produto">
+                            <h3 class="titulo-produto">Colares</h3>
+                            <p class="subtitulo-produto">Detalhes perfeitos</p>
+                        </header>
+                    </article>
+                </section>
+            </article>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <article class="container">
+            <section class="conteudo-rodape">
+                <h3 class="marca-rodape">BIJUTECH</h3>
+                <nav class="navegacao-rodape">
+                    <a href="#" class="link-rodape">Sobre</a>
+                    <a href="#" class="link-rodape">Contato</a>
+                    <a href="#" class="link-rodape">Privacidade</a>
+                    <a href="#" class="link-rodape">Termos</a>
+                </nav>
+                <p class="direitos-autorais">
+                    © 2025 BIJUTECH. Todos os direitos reservados.
+                </p>
+            </section>
+        </article>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
